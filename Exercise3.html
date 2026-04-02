@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 2</title>
+
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <!-- Задача 3 -->
+      <script>
+      let letter;
+      let result = "";
+      let correctLetter = "a";
+
+      while (letter !== correctLetter) {
+        letter = prompt("Введіть букву", "c");
+
+        if (letter !== correctLetter) {
+          result = letter + result;
+        }
+      }
+
+      document.write(`Усі букви у зворотному порядку: ${result}`);
+    </script>
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>
